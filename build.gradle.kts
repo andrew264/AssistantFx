@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "org.andrew264"
-version = "0.1.0"
+version = "0.1.1"
 
 repositories {
     mavenCentral()
@@ -21,4 +21,8 @@ java {
     toolchain {
         languageVersion = JavaLanguageVersion.of(27)
     }
+}
+
+tasks.withType<JavaCompile>().configureEach {
+    options.release = 17
 }
